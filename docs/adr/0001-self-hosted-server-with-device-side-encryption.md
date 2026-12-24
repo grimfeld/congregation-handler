@@ -39,7 +39,6 @@ What the server can read: account IDs and roles, password hashes, authenticator 
 - Usernames must not put real names on the server: generated usernames, or stored only in scrambled form.
 - Recovery when every elder loses their devices (a printed recovery key was proposed).
 - Which roles count as admin, and whether granting a role needs a second admin.
-- App framework (Tauri 2 or Flutter) and the server's stack.
 - Which hosts get a one-click deployment.
 - Map tiles: fetching them from a map provider tells that provider the congregation's area.
 - An independent security review before real congregations rely on it.

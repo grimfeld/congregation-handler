@@ -24,7 +24,13 @@ An admin app for Jehovah's Witnesses congregations, meant to replace apps like N
 
 ## Stack
 
-Not decided yet, for the apps or the server. Research is in `docs/research/`. Don't pick a framework, language or sync technology implicitly by scaffolding code or adding a dependency: propose it and ask first.
+- **Apps:** Tauri 2, interface in Svelte and TypeScript.
+- **Server:** Rust, one program with a SQLite file.
+- **Shared Rust library** for encryption and data formats, used by the apps and the server.
+- **Encryption:** libsodium. Never write cryptography for this project.
+- **Oldest devices supported:** Android 10, iOS 16, Windows 10, macOS 12, Ubuntu 22.04 or equivalent.
+
+See `docs/adr/0002-tauri-svelte-apps-and-rust-server.md`. The choice is confirmed only once the first slice described there passes. Ask before adding a dependency or changing any of this.
 
 ## Shipping
 
