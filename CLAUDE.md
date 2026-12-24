@@ -11,7 +11,11 @@ An admin app for Jehovah's Witnesses congregations, meant to replace apps like N
 
 ## Hard constraints
 
-- **No server stores congregation data.** Data lives on the devices. Never add a backend, hosted database or third-party service that holds it.
+- **The server never holds readable personal data.** Each congregation self-hosts one server for accounts, roles and sync. Everything that can be encrypted is encrypted on the device, with random keys that exist only on devices: never derived from a password, never sent to the server. See `docs/adr/0001-self-hosted-server-with-device-side-encryption.md`.
+- **No central service.** The project hosts nothing for congregations.
+- **Admins create every account and approve every new device.** Nobody signs up. Login is a username and password, optionally with an authenticator app. No email addresses.
+- **Only elders can read more than a person's first name and surname.**
+- **The app never holds** free-text notes, addresses, or anything about householders. A territory is only an outline on the map, assigned to members.
 - **Sync between devices must be easy** for a non-technical user to set up and keep working.
 - **Runs on device on 5 platforms:** Windows, macOS, Linux, iOS and Android.
 - **Performance on slow, older devices is a priority.** Weigh every dependency and feature against it.
@@ -20,7 +24,7 @@ An admin app for Jehovah's Witnesses congregations, meant to replace apps like N
 
 ## Stack
 
-Not decided yet. Don't pick a framework, language or sync technology implicitly by scaffolding code or adding a dependency: propose it and ask first.
+Not decided yet, for the apps or the server. Research is in `docs/research/`. Don't pick a framework, language or sync technology implicitly by scaffolding code or adding a dependency: propose it and ask first.
 
 ## Shipping
 

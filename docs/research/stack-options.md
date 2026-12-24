@@ -1,5 +1,7 @@
 # Stack options for Congregation Handler
 
+> **Superseded in part (2026-12-24).** The sync, transport and permissions recommendation below (iroh, signed operation log, peer-validated roles) was replaced by `docs/adr/0001-self-hosted-server-with-device-side-encryption.md`. The framework comparison still stands.
+
 Researched 2026-12-14. Version numbers and dates come from the package registries (npm, crates.io, pub.dev, NuGet, Maven Central) on that day. Other claims cite the project's own repository file. Where a claim could not be checked against a primary source from the research environment (most vendor doc sites were unreachable; only GitHub raw files and registries were), it is marked **unverified**.
 
 Nothing here is decided. This file is input for the owner's stack decision (see `CLAUDE.md`, "Stack").
